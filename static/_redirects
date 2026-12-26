@@ -5,5 +5,8 @@
 /schlomo/google-g-suite             https://schlomo.schapiro.org/p/software.html 301
 /schlomo/downloads                  https://schlomo.schapiro.org/p/software.html 301
 
+/boris                              https://boris.schapiro.org/ 301
+/boris/*                            https://boris.schapiro.org/ 301
+
 /system/app/pages/sitemap/hierarchy / 301
 /system/app/pages/recentChanges     / 301
