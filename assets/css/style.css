@@ -110,6 +110,12 @@ h2 {
   & p { margin: 0.25rem 0 0; color: var(--text-light); }
 }
 
+.archive-note {
+  margin-block-start: 2.5rem;
+  text-align: center;
+  color: var(--text-light);
+}
+
 footer {
   max-inline-size: 30rem;
   margin: 3rem auto 0;

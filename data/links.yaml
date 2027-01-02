@@ -37,3 +37,7 @@
       image: kosherberlin.png
       padded: true
       description: Blog about kosher life in Berlin.
+    - name: Schlomo Schapiro Consulting
+      url: https://consulting.schlomo.schapiro.org/
+      image: schlomo.jpeg
+      description: Independent IT consulting, AI development & Open Source support.
