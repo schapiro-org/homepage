@@ -1,5 +1,4 @@
 {{ define "main" }}
-{{ .Content }}
 {{ range hugo.Data.links }}
 <h2>{{ .section }}</h2>
 <section class="cards">
@@ -20,5 +19,8 @@
   </a>
   {{ end }}
 </section>
+{{ end }}
+{{ with .Content }}
+<div class="archive-note">{{ . }}</div>
 {{ end }}
 {{ end }}
